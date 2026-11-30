@@ -23,11 +23,11 @@ Aplikasi ini dibuat sebagai tugas Ujian Tengah Semester mata kuliah **Pemrograma
 
 | Splash | Login | Register |
 |:---:|:---:|:---:|
-| ![Splash](screenshots/splashscreen.jpg) | ![Login1](screenshots/login1.jpg) |![Login2](screenshots/login2.jpg) | ![Register](screenshots/register.jpg) |
+| ![Splash](screenshots/splashscreen.jpeg) | ![Login1](screenshots/login1.jpeg) |![Login2](screenshots/login2.jpeg) | ![Register](screenshots/register.jpeg) |
 
 | Daftar Sayur | Peta Pemasok | Tentang Aplikasi |
 |:---:|:---:|:---:|
-| ![Daftar Sayur](screenshots/beranda.jpg) | ![Peta](screenshots/maps.jpg) | ![About](screenshots/tentangApk.jpg) |
+| ![Daftar Sayur](screenshots/beranda.jpeg) | ![Peta](screenshots/maps.jpeg) | ![About](screenshots/tentangApk.jpeg) |
 
 > Simpan screenshot di folder `screenshots/` agar gambar di atas tampil.
 
